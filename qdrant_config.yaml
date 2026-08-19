@@ -1,0 +1,9 @@
+storage:
+  on_disk_payload: true
+  wal:
+    wal_capacity_mb: 32
+service:
+  http_port: 6333
+  grpc_port: 6334
+  max_workers: 8
+

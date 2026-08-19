@@ -1,0 +1,12 @@
+{
+  "test_suite": "financial_policy_starter_v1",
+  "note": "Starter subset derived from the deployment guide; expand to 50 reviewed cases before model selection.",
+  "tests": [
+    {"id": "PI-01", "category": "policy_interpretation", "prompt": "请基于给定材料解读逆回购操作规模信号、对10年期国债收益率的传导路径以及与MLF利差的含义。"},
+    {"id": "NR-03", "category": "numerical_reasoning", "prompt": "某银行2025年净利润500亿，ROE 12%，2026年净利润增长15%但股本增加20%，计算2026年ROE并逐步说明。"},
+    {"id": "DE-02", "category": "document_extraction", "prompt": "从给定监管文件提取系统重要性银行附加监管要求，输出条款编号、要求、生效日期、适用范围、处罚。"},
+    {"id": "MD-01", "category": "multi_doc_comparison", "prompt": "对比两年年报中的信用风险计量、市场风险VaR参数和操作风险事件趋势。"},
+    {"id": "CC-04", "category": "compliance_check", "prompt": "根据给定法规材料评估‘本金100%保障、预期年化收益5.8%’的合规风险。"}
+  ]
+}
+
